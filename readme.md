@@ -44,8 +44,6 @@ git --version
 
 ### 1. Clone o repositório
 
-Abra o terminal (Prompt de Comando, PowerShell ou Terminal do Mac/Linux) e execute:
-
 ```bash
 git clone https://github.com/ferreiramariana/desafio-qa.git
 ```
@@ -63,8 +61,6 @@ Este comando irá baixar o Cypress e todas as outras dependências necessárias:
 ```bash
 npm install
 ```
-
-> ⏳ Aguarde a instalação. Pode demorar alguns minutos na primeira vez, pois o Cypress é baixado automaticamente.
 
 ---
 
@@ -105,3 +101,4 @@ desafio-qa/
 ├── cypress.config.js # Configurações do Cypress
 ├── package.json      # Dependências e scripts do projeto
 └── README.md         # Este arquivo
+
